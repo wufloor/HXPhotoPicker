@@ -1334,6 +1334,7 @@ open class EditorViewController: HXBaseViewController {
     }
     
     func removeVideo() {
+        guard let editorView = editorView else { return }
         if editorView.type == .video {
             editorView.pauseVideo()
             musicPlayer?.stopPlay()
